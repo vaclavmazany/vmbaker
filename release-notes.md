@@ -3,8 +3,8 @@
 0.9.8 - not yet released (WIP)
 
 * NEW : option to save the last bake settings into the Maya scene file (Save last settings); Blender support in progress
-* FIX : Maya decimal number input accepts both comma and dot; typing a second separator is rejected (issue #12)
-* FIX : slider changes apply immediately to dependent settings and preset saves instead of only on mouse release
+* FIX : Maya UI (PySide) — decimal number input accepts both comma and dot; typing a second separator is rejected (issue #12)
+* FIX : Maya UI (PySide) — sliders now trigger dependent settings updates and preset saves when their value changes; previously only the paired number field did
 
 0.9.7
 
