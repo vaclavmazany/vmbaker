@@ -1,5 +1,11 @@
 # Release notes
 
+0.9.8 - not yet released (WIP)
+
+* NEW : option to save the last bake settings into the Maya scene file (Save last settings); Blender support in progress
+* FIX : Maya decimal number input accepts both comma and dot; typing a second separator is rejected (issue #12)
+* FIX : slider changes apply immediately to dependent settings and preset saves instead of only on mouse release
+
 0.9.7
 
 * NEW : option to sample normalmap textures linked in the shader graph (supporting multiple UV sets and basic UV transforms)
