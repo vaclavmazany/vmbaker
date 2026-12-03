@@ -4,7 +4,8 @@
 
 * NEW : option to save the last bake settings into the Maya scene file (Save last settings); Blender support in progress
 * FIX : Maya UI (PySide) — decimal number input accepts both comma and dot; typing a second separator is rejected (issue #12)
-* FIX : Maya UI (PySide) — sliders now trigger dependent settings updates and preset saves when their value changes; previously only the paired number field did
+* FIX : Maya UI (PySide) — sliders now trigger dependent settings updates and preset saves when their value changes; previously only the paired number field did (issue #15)
+* FIX : Maya UI (PySide) — applying a group preset affects only the tab that owns it instead of all tabs (issue #14)
 
 0.9.7
 
