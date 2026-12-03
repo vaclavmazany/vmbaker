@@ -2,7 +2,7 @@
 
 0.9.8 - not yet released (WIP)
 
-* NEW : "Save last settings in scene" option — settings that differ from defaults are stored in the Maya scene file and restored when the UI opens; remove or rename the VmBaker_Settings node to reset; Blender support in progress (issue #7)
+* NEW : "Save/Load last scene settings" option — settings that differ from defaults are stored in the scene file and restored when the UI opens; remove or rename the VmBaker_Settings node to reset; Blender support in progress (issue #7)
 * FIX : Maya UI (PySide) — decimal number input accepts both comma and dot; typing a second separator is rejected (issue #12)
 * FIX : Maya UI (PySide) — sliders now trigger dependent settings updates and preset saves when their value changes; previously only the paired number field did (issue #15)
 * FIX : Maya UI (PySide) — applying a group preset affects only the tab that owns it instead of all tabs (issue #14)
